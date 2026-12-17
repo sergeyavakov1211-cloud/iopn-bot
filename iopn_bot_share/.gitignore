@@ -1,0 +1,30 @@
+# --- runtime state ---
+data/
+logs/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# --- user-private inputs ---
+wallets.local.txt
+proxies.local.txt
+answers.local.txt
+.env
+*.har
+
+# --- developer scratch ---
+_analysis/
+*.pyc
+__pycache__/
+
+# --- virtualenv ---
+.venv/
+venv/
+env/
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

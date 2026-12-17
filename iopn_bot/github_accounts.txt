@@ -1,0 +1,12 @@
+# One GitHub login per line, bound 1:1 to wallets (same order as wallets.txt).
+# Format: login:password
+# Optional email: login:password:email@example.com
+#
+# Requirements:
+#   - Fresh GitHub accounts WITHOUT 2FA (bot cannot pass OTP)
+#   - One unique GitHub per wallet (faucet checks eligibility / sybil)
+#   - Same count as wallets.txt for full automation
+#
+# Example:
+# myghuser1:MySecretPass123
+# myghuser2:MySecretPass456:mail@example.com

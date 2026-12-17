@@ -1,0 +1,275 @@
+A protocol-level digital identity solution with self-sovereign identity and zero-knowledge proofs
+
+Technology should empower people, not exploit them, inverting the extractive model of Big Tech platforms
+
+NG9 Holding from Abu Dhabi
+
+Building infrastructure where users control their data, identity, and value rather than having it extracted by centralized platforms
+
+To build infrastructure that enables digital sovereignty for individuals and enterprises, prioritizing human empowerment over corporate extraction
+
+Internet of People powered by networks
+
+Technical, legal, and economic sovereignty
+
+A sovereign-ready Layer-1 blockchain infrastructure with 10,000+ TPS and sub-second finality
+
+To bridge Web2 and Web3 through gaming experiences while driving user acquisition
+
+Blockchain serves as the trustless verification layer for AI operations, ensuring integrity of training data, model checkpoints, and inference outputs
+What popular programming language can developers use to build on OPN Chain?
+👉Solidity 
+
+➖How long does transaction finality take on OPN Chain? 
+👉Less than 1 second  
+
+➖How many transactions per second can OPN Chain process?
+👉10,000+ TPS  
+
+➖Which IOPn product provides identity at the protocol level on OPN Chain?
+👉Neo ID 
+
+➖Which SDK is OPN Chain built on?
+👉Cosmos SDK 
+
+➖What does EVM-compatible mean for developers?
+👉They can use Ethereum tools and Solidity 
+
+➖What consensus mechanism does OPN Chain use?
+👉BFT 
+
+➖What type of blockchain is OPN Chain?
+👉Layer-1 blockchain 
+
+➖What is one key benefit of OPN Chain's instant finality? 
+👉Transactions are confirmed and irreversible almost immediately 
+
+➖What type of applications is OPN Chain designed for? 
+👉Both digital and physical applications
+.A self-custodial neobank for spending, trading, and saving.
+.Paying for everyday purchases via the Tria card.
+.Spend, Trading, and Savings.
+.One-click swaps with reduced multi-chain friction.
+.BTC and stablecoins.
+.All of the above.
+.Access to IOPn assets, trading routes, and RWA-derived yield products.
+.20 dollars.
+.Up to 6 percent
+.Make crypto usable in everyday life while staying self-custodial.
+How does IOPn describe the starting point for digital sovereignty?
+✅Answer: Controlling your identity with one credential, your rules, everywhere
+
+What is the fundamental difference between current systems and IOPn's approach?
+✅Answer: Current systems are optimized for extraction; IOPn is built for empowerment
+
+What does IOPn mean by "sovereign infrastructure"?
+✅Answer: Infrastructure where you control your identity, assets, and future
+
+Who is affected by the current lack of digital ownership?
+✅Answer: Individuals, businesses, and governments
+
+What does "Internet of People" represent in IOPn's vision?
+✅Answer: A network where infrastructure serves people, not platforms
+
+According to IOPn's vision, who currently controls your digital identity?
+✅Answer: The platforms you use
+
+What is the core problem IOPn addresses?
+✅Answer: Lack of ownership over digital identity, data, and accounts
+Ответы на IOPN
+IOPn: Answer 5 Lessons 
+IOPn: Building Sovereign Infrastructure For Everyone
+
+What transition does the article highlight regarding access to infrastructure?
+From institutional-only infra to open infra for individuals
+
+Which of the following is not the guiding principle of IOPn? 
+You earn dividends from platforms
+
+How does IOPn treat people differently from typical platforms?
+As participants with agency and upside
+
+What distinguishes the “Internet of People” from today’s platform-centric internet?
+It treats individuals as participants with ownership and agency
+
+NeoID exists in the ecosystem to enable:
+Portable identities tied to credentials and reputation
+
+Which of the following describes IOPn’s approach to real-world assets (RWAs) and finance?
+Tokenization and compliant rails enable global access
+
+In the IOPn ecosystem, value primarily flows:
+Directly to people who participate and contribute
+
+According to the article, what is the root issue with today’s centralized internet?
+Optimization for extraction instead of participation
+
+Why is the Testnet considered meaningful beyond technical experimentation?
+It demonstrated a functional participant-driven ecosystem
+
+What does OPN Chain provide that makes it suitable for real-world use?
+Fast execution, low cost, and interoperability
+IOPn: Answer 6 Lessons 
+IOPn: Building the Internet of People Broadcast Quiz
+
+What is the core principle behind IOPn's approach to digital identity?
+Users carry a sovereign digital identity across apps and services, choosing what data to share
+
+What is the primary focus of ATLAS data centers?
+Building sovereign AI environments for governments with secure data ownership
+
+What does IOPn's reputation and tier system offer to users?
+Access to services, multipliers, giveaways, campaigns, and rewards for loyal participation
+
+What personal experience inspired Jimi to enter the Web3 space?
+Failing banking systems
+
+According to Jimi, what is the fundamental problem with the current internet?
+The internet defaults to an institution-first design where users are added at the end.
+
+What key signal did IOPn's Testnet reveal about the community?
+Users cared about governance, visibility, and feedback as much as the features themselves
+
+In IOPn's value flow model, where is the user positioned?
+At the center, with an identity that follows every transaction
+
+What is Jimi's one-line statement to revisit in 6 months? 
+Infrastructure decides who has power, even if it's neutral
+
+How does OPN Chain differentiate itself from other blockchain networks?
+With NEO ID, the environment plugs into the user rather than the user fitting into the chain's structure
+
+What does ATLAS stand for in the IOPn ecosystem? 
+Advanced Tokenized Liquid AI Stack
+ What is OPN Hub?
+: A one-stop shop to access all IOPn verticals
+
+- What gaming experience inspired the Nexus battle pass system?
+: Fortnite
+
+- What can care packages contain?
+: A random mix of REPs, XPs, NFTs, and badges
+
+- How can users upgrade from Freemium to Premium battle pass?
+: By using REP points
+
+- What are the three tiers of the battle pass system?
+: Freemium, Premium, Paid
+
+- What is the first step to enter Nexus?
+: Connect your N-wallet on OPN Hub
+
+- How do users earn REP through referrals?
+: When referred, friends sign up and complete tasks
+
+- What is IOPn's internal gamified reputation system called?
+: nexus
+
+- What is the purpose of REP points in Nexus?
+: Spending on battle passes & care packages
+
+- What does XP determine in the Nexus ecosystem?
+: Your global ranking compared to other users
+
+1. Which region's regulations influenced IOPn's focus on RWA tokenization?
+- UAE
+
+2. What is the new token ticker for IOPn?
+- IOPN
+
+3. Which of these is NOT mentioned as a tokenizable asset?
+- Domain names
+
+4. What is Mosaic?
+- IOPn's native real-world asset tokenization platform
+
+5. The name "Mosaic" comes from the concept of small pieces of ____ forming a larger artwork, just like token holders forming part of a bigger asset.
+- Stone
+
+6. What is the core purpose of RWA tokenization according to IOPn?
+- Upgrading ownership and democratizing access to assets
+
+7. What does IOPn stand for?
+- Internet of People powered by Networks
+
+8. What is the maximum number of tokens a user can buy per asset on Mosaic?
+- 5
+
+9. What can users see in their Mosaic portfolio?
+- Ownership percentage, assets owned, history chart, and advice
+
+10. Which asset categories are available on Mosaic?
+- Real estate, compute, and commodities
+- What is IOPn's stated growth philosophy?
+: Slow, steady, and healthy
+
+- What is the expected minimum staking amount?
+: $100
+
+- How much yield in $IOPn can a 2-year staker earn on their stake?
+: %50
+
+- In Sovereign Staking, users can convert their staked stablecoins into $IOPN at a fixed price of 6 cents anytime during the staking term.
+: True
+
+- When can stakers start claiming their $IOPN rewards?
+: From Day 1
+
+- What staking durations are available in Sovereign Staking?
+: 1 year or 2 years
+
+- Why did IOPn choose Sovereign Staking over traditional VC raises?
+: To put the community first and avoid VC dump cycles
+
+- At what fixed price can stakers convert stablecoins into $IOPn?
+: 6 cents
+
+- What happens if a user unstakes early?
+: A penalty is applied, which goes into referral programs
+
+- What is Sovereign Staking
+: Staking stablecoins to earn yield in $IOPN tokens
+
+week1-lesson11
+What is the OPN Builder's Pass tied to, and what does it represent?
+A verified wallet; the start of a builder's reputation journey
+The Builder's Hub and the Dashboard serve distinct functions. Which pairing is correct?
+Hub = community layer || Dashboard = infrastructure layer
+What is the format of the Top 10 pitch?
+10-min pitch; 5-min Q&A
+Which is listed as a non-monetary benefit for the winners?
+A free zone business license in RAK Innovation City
+A builder completes Season 1 but doesn't place in the Top 3. Based on how the programme is designed, what do they still walk away with?
+A permanent onchain record and credentials tied to their wallet
+According to the verification flow, what is the correct order of the first three steps?
+Connect wallet → Connect Discord → Verify deployment on OPN Chain
+What distinguishes Stage 1 from Stage 2 in the selection funnel?
+Stage 1 proves you shipped; Stage 2 proves you improved
+Which of these is NOT named as a basis for earning ecosystem reputation?
+Social media following
+Which vertical is the focus of Season 1?
+DeFi & Open Finance
+For deployment to qualify, which condition is NOT required?
+The project includes a pitch deck at submission
+
+week1-lesson12
+What problem does onchain business identity specifically claim to reduce?
+Document fraud, beneficial ownership obfuscation, and shell company formation
+Innovation City is located in which Emirate?
+Ras Al Khaimah
+To address risks in autonomous AI workflows, what safeguard did IOPn's COO cite?
+Human-in-the-loop authorization for critical actions
+How does the system reduce fraud risk for the wider ecosystem?
+By permanently recording every ownership change and compliance update on a public, auditable ledger
+What can a business actually do with an on-chain identity that it couldn't before?
+Let banks, regulators, and investors verify its authenticity in seconds instead of days
+For a company registered in Innovation City, what changes about its business license?
+It shifts from a PDF/database entry to a live, verifiable on-chain identity
+Why is this identity described as travelling "across borders"?
+It's a cryptographically verifiable record that holds up across jurisdictions and platforms
+What technical property defines the digital business identity issued on OPN Chain?
+A soulbound, immutable digital asset tied to the company
+What makes this identity "future-ready" for an AI-driven economy?
+It lets AI agents autonomously verify and interact with businesses at machine speed
+Why is verifiable business identity positioned as foundational for Agentic AI at government scale?
+It gives autonomous agents a trustworthy way to confirm a business's authenticity in seconds rather than days

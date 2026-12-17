@@ -1,0 +1,11 @@
+# Проверьте, что requirements.txt содержит все необходимое
+
+web3>=6.15.0
+requests>=2.32.0
+aiohttp>=3.10.0
+selenium>=4.22.0
+python-dotenv>=1.0.0
+cryptography>=42.0.0
+loguru>=0.7.0
+eth-account>=0.13.0
+ | Out-File -FilePath requirements.txt -Encoding UTF8
